@@ -1,0 +1,66 @@
+paths:
+
+  raw_solexs: data/raw/solexs
+
+  raw_hel1os: data/raw/hel1os
+
+  extracted: data/extracted
+
+  processed: data/processed
+
+  output: outputs
+
+
+processing:
+
+  resample: 1S
+
+  rolling_windows:
+
+    - 5
+
+    - 15
+
+    - 30
+
+  denoise:
+
+    method: wavelet
+
+    wavelet: db4
+
+    level: 3
+
+  kalman: true
+
+
+features:
+
+  derivatives: true
+
+  entropy: true
+
+  wavelet_energy: true
+
+  rolling_stats: true
+
+  hardness_ratio: true
+
+  dtw: true
+
+  cross_correlation: true
+
+
+labels:
+
+  horizons:
+
+    - 5
+
+    - 10
+
+    - 20
+
+    - 30
+
+    - 60

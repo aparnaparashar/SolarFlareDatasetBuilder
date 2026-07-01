@@ -1,0 +1,24 @@
+# Large generated data and runtime artifacts
+/data/
+/extracted/
+/outputs/
+/processed/
+/logs/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter / editor noise
+.ipynb_checkpoints/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

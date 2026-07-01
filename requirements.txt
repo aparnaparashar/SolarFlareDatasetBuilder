@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+astropy
+pywavelets
+scikit-learn
+matplotlib
+tqdm
+joblib
+pyyaml
+h5py
+statsmodels
+ruptures
+tslearn
+numba
