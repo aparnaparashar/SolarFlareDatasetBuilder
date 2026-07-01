@@ -4,6 +4,21 @@
 /outputs/
 /processed/
 /logs/
+/models/
+/checkpoints/
+
+# Large binary and archive files
+*.zip
+*.gz
+*.fits
+*.parquet
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.csv
 
 # Python caches and local environments
 __pycache__/
